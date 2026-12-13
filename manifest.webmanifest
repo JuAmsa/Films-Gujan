@@ -1,6 +1,6 @@
 {
-  "name": "On regarde quoi ?",
-  "short_name": "On regarde quoi",
+  "name": "Films Gujan",
+  "short_name": "Films Gujan",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
